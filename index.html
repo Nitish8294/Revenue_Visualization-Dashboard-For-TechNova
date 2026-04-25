@@ -1,23 +1,50 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chart_project</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script src="script.js"></script>
-  </head>
-  <body>
-    <div class="chart-container">
-      <h2>Line chart</h2>
-      <canvas type="" id="myChart" width="400" height="200"></canvas>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chart Dashboard</title>
 
-      <h2>Bar chart</h2>
-      <canvas type="" id="myChart1" width="400" height="200"></canvas>
+  <link rel="stylesheet" href="style.css"/>
+</head>
 
-      <h2>Pie chart</h2>
-      <canvas type="" id="myChart2" width="400" height="200"></canvas>
+<body>
+
+  <!-- HEADER + NAVBAR -->
+  <header class="header">
+    <div class="logo">📊 Chart Dashboard</div>
+    <nav class="navbar">
+      <a href="#" class="brand">Tachnva</a>
+      <a href="#">Home</a>
+      <a href="#">Analytics</a>
+      <a href="#">Reports</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+
+    <div class="chart-card">
+      <h2>Line Chart</h2>
+      <canvas id="myChart"></canvas>
     </div>
-  </body>
+
+    <div class="chart-card">
+      <h2>Bar Chart</h2>
+      <canvas id="myChart1"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h2>Pie Chart</h2>
+      <canvas id="myChart2"></canvas>
+    </div>
+
+  </div>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</body>
 </html>

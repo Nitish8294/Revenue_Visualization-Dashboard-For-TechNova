@@ -1,6 +1,3 @@
-// Correction the whole core 
-// Correction the whole core
-
 document.addEventListener('DOMContentLoaded', () => {
     const ctx = document.getElementById('myChart').getContext('2d');
     const cxt1 = document.getElementById('myChart1').getContext('2d');
@@ -46,7 +43,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // ctx1 is a bar chart showing revenue
     new Chart(cxt1, {
         type: 'bar',
         data: {
@@ -71,7 +67,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // ctx2 is a pie chart showing distribution for June
     new Chart(cxt2, {
         type: 'pie',
         data: {
@@ -99,4 +94,3 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 });
- 
